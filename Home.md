@@ -7,7 +7,7 @@
 
 **개인정보**
 
-![증명사진](https://user-images.githubusercontent.com/66172856/84599961-d472ec80-aeb0-11ea-9900-34bea4733107.jpeg" width="90%">)
+![증명사진](https://user-images.githubusercontent.com/66172856/84599961-d472ec80-aeb0-11ea-9900-34bea4733107.jpeg)<img width="90" height="50"></img>
 
 |항목| 설명 |
 |--------|---------------------------|
