@@ -7,7 +7,7 @@
 
 **개인정보**
 
-![증명사진](file:///Users/iyewon/Desktop/20195220%20이예원/2020-01/증명사진.jpeg)
+![증명사진](https://user-images.githubusercontent.com/66172856/84599961-d472ec80-aeb0-11ea-9900-34bea4733107.jpeg)
 
 |항목| 설명 |
 |--------|---------------------------|
